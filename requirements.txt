@@ -1,0 +1,16 @@
+pandas
+numpy
+mysql-connector-python
+pymysql
+psycopg2-binary
+sqlalchemy
+python-dotenv
+pyyaml
+pyspark
+pytest
+great-expectations
+apache-airflow
+dbt-core
+dbt-mysql
+ruff
+black

@@ -1,0 +1,11 @@
+service_type_id,service_type_name,standard_duration_mins,base_price,requires_parts
+ST001,Oil Change,60,79.99,Y
+ST002,Full Service,180,249.99,Y
+ST003,MOT Check,75,54.99,N
+ST004,Brake Inspection,90,119.99,Y
+ST005,Battery Replacement,45,159.99,Y
+ST006,Tyre Replacement,80,189.99,Y
+ST007,Engine Diagnostics,120,139.99,N
+ST008,Software Update,60,39.99,N
+ST009,Air Conditioning Service,90,109.99,Y
+ST010,Warranty Inspection,100,0.0,N

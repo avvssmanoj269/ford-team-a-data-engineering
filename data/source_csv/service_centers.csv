@@ -1,0 +1,21 @@
+service_center_id,service_center_name,region_id,city,capacity_per_day,opening_time,closing_time,active_flag
+SC001,Ford Manchester Service Hub 1,R001,Manchester,35,08:00,18:00,Y
+SC002,Ford London Service Hub 1,R002,London,18,08:00,18:00,Y
+SC003,Ford Birmingham Service Hub 1,R003,Birmingham,18,08:00,18:00,Y
+SC004,Ford Glasgow Service Hub 1,R004,Glasgow,35,08:00,18:00,Y
+SC005,Ford Cardiff Service Hub 1,R005,Cardiff,22,08:00,18:00,Y
+SC006,Ford Dublin Service Hub 1,R006,Dublin,20,08:00,18:00,Y
+SC007,Ford Norwich Service Hub 1,R007,Norwich,20,08:00,18:00,Y
+SC008,Ford Bristol Service Hub 1,R008,Bristol,20,08:00,18:00,Y
+SC009,Ford Newcastle Service Hub 1,R009,Newcastle,35,08:00,18:00,Y
+SC010,Ford Exeter Service Hub 1,R010,Exeter,18,08:00,18:00,Y
+SC011,Ford Manchester Service Hub 2,R001,Manchester,35,08:00,18:00,Y
+SC012,Ford London Service Hub 2,R002,London,35,08:00,18:00,Y
+SC013,Ford Birmingham Service Hub 2,R003,Birmingham,30,08:00,18:00,Y
+SC014,Ford Glasgow Service Hub 2,R004,Glasgow,18,08:00,18:00,Y
+SC015,Ford Cardiff Service Hub 2,R005,Cardiff,30,08:00,18:00,Y
+SC016,Ford Dublin Service Hub 2,R006,Dublin,25,08:00,18:00,Y
+SC017,Ford Norwich Service Hub 2,R007,Norwich,18,08:00,18:00,Y
+SC018,Ford Bristol Service Hub 2,R008,Bristol,18,08:00,18:00,Y
+SC019,Ford Newcastle Service Hub 2,R009,Newcastle,18,08:00,18:00,Y
+SC020,Ford Exeter Service Hub 2,R010,Exeter,20,08:00,18:00,Y

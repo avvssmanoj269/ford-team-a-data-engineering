@@ -1,0 +1,64 @@
+file_name,column_name,sample_value
+regions.csv,region_id,R001
+regions.csv,region_name,North
+regions.csv,country,UK
+regions.csv,city,Manchester
+regions.csv,timezone,Europe/London
+service_types.csv,service_type_id,ST001
+service_types.csv,service_type_name,Oil Change
+service_types.csv,standard_duration_mins,60
+service_types.csv,base_price,79.99
+service_types.csv,requires_parts,Y
+booking_channels.csv,channel_id,CH001
+booking_channels.csv,channel_name,Website
+booking_channels.csv,channel_group,Online
+booking_channels.csv,is_digital,Y
+service_centers.csv,service_center_id,SC001
+service_centers.csv,service_center_name,Ford Manchester Service Hub 1
+service_centers.csv,region_id,R001
+service_centers.csv,city,Manchester
+service_centers.csv,capacity_per_day,35
+service_centers.csv,opening_time,08:00
+service_centers.csv,closing_time,18:00
+service_centers.csv,active_flag,Y
+customers.csv,customer_id,CUST00001
+customers.csv,first_name,Harry
+customers.csv,last_name,Thomas
+customers.csv,email,harry.thomas1@example.com
+customers.csv,phone,+447602632297
+customers.csv,address_city,Exeter
+customers.csv,region_id,R010
+customers.csv,customer_segment,Fleet
+customers.csv,created_at,2023-01-28 00:00:00
+customers.csv,updated_at,2023-04-29 00:00:00
+vehicles.csv,vehicle_id,VEH00001
+vehicles.csv,customer_id,CUST00001
+vehicles.csv,registration_number,LM17 SUV
+vehicles.csv,vin,WF049334123187995711
+vehicles.csv,vehicle_model,Ranger
+vehicles.csv,vehicle_year,2024
+vehicles.csv,fuel_type,Petrol
+vehicles.csv,warranty_status,Expired
+vehicles.csv,purchase_date,2024-02-15
+vehicles.csv,created_at,2024-02-15 00:00:00
+bookings.csv,booking_id,BKG000001
+bookings.csv,customer_id,CUST00030
+bookings.csv,vehicle_id,VEH00041
+bookings.csv,service_center_id,SC014
+bookings.csv,service_type_id,ST009
+bookings.csv,channel_id,CH004
+bookings.csv,preferred_service_date,2025-09-15
+bookings.csv,preferred_time_slot,14:00-16:00
+bookings.csv,booking_status,Confirmed
+bookings.csv,booking_created_at,2025-09-13 12:31:00
+bookings.csv,booking_updated_at,2025-09-16 05:31:00
+bookings.csv,estimated_price,109.99
+bookings.csv,customer_notes,Call before service
+booking_status_events.json,event_id,EVT0000001
+booking_status_events.json,booking_id,BKG000001
+booking_status_events.json,old_status,
+booking_status_events.json,new_status,Created
+booking_status_events.json,event_timestamp,2025-09-13T12:31:00
+booking_status_events.json,event_source,system
+booking_status_events.json,reason_code,
+booking_status_events.json,comments,Updated by service advisor

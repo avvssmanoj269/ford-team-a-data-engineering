@@ -1,0 +1,5 @@
+channel_id,channel_name,channel_group,is_digital
+CH001,Website,Online,Y
+CH002,Mobile App,Online,Y
+CH003,Call Center,Assisted,N
+CH004,Walk-in,Offline,N

@@ -1,0 +1,11 @@
+region_id,region_name,country,city,timezone
+R001,North,UK,Manchester,Europe/London
+R002,South,UK,London,Europe/London
+R003,Midlands,UK,Birmingham,Europe/London
+R004,Scotland,UK,Glasgow,Europe/London
+R005,Wales,UK,Cardiff,Europe/London
+R006,Ireland,Ireland,Dublin,Europe/Dublin
+R007,East,UK,Norwich,Europe/London
+R008,West,UK,Bristol,Europe/London
+R009,North East,UK,Newcastle,Europe/London
+R010,South West,UK,Exeter,Europe/London
