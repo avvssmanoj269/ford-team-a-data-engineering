@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Ford Team A Dataset Pack
 
 Team A represents the Customer & Vehicle Service Booking System.
@@ -34,3 +35,6 @@ Team A represents the Customer & Vehicle Service Booking System.
 
 ## First Step
 Load the reference and transaction CSV files into PostgreSQL. Keep the JSON file outside PostgreSQL initially to simulate event/API data.
+=======
+# ford-team-a-data-engineering
+>>>>>>> ae0d61c12f6e3437e87944fc1518be3e2ef79acd
