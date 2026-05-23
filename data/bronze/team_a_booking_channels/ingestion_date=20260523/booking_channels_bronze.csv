@@ -1,0 +1,5 @@
+channel_id,channel_name,channel_group,is_digital,_source_system,_source_table,_ingested_at_utc
+CH001,Website,Online,Y,mysql_team_a,booking_channels,2026-05-23 13:14:07
+CH002,Mobile App,Online,Y,mysql_team_a,booking_channels,2026-05-23 13:14:07
+CH003,Call Center,Assisted,N,mysql_team_a,booking_channels,2026-05-23 13:14:07
+CH004,Walk-in,Offline,N,mysql_team_a,booking_channels,2026-05-23 13:14:07

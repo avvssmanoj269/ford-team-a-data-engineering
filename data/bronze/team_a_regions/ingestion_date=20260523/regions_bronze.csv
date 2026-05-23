@@ -1,0 +1,11 @@
+region_id,region_name,country,city,timezone,_source_system,_source_table,_ingested_at_utc
+R001,North,UK,Manchester,Europe/London,mysql_team_a,regions,2026-05-23 13:14:07
+R002,South,UK,London,Europe/London,mysql_team_a,regions,2026-05-23 13:14:07
+R003,Midlands,UK,Birmingham,Europe/London,mysql_team_a,regions,2026-05-23 13:14:07
+R004,Scotland,UK,Glasgow,Europe/London,mysql_team_a,regions,2026-05-23 13:14:07
+R005,Wales,UK,Cardiff,Europe/London,mysql_team_a,regions,2026-05-23 13:14:07
+R006,Ireland,Ireland,Dublin,Europe/Dublin,mysql_team_a,regions,2026-05-23 13:14:07
+R007,East,UK,Norwich,Europe/London,mysql_team_a,regions,2026-05-23 13:14:07
+R008,West,UK,Bristol,Europe/London,mysql_team_a,regions,2026-05-23 13:14:07
+R009,North East,UK,Newcastle,Europe/London,mysql_team_a,regions,2026-05-23 13:14:07
+R010,South West,UK,Exeter,Europe/London,mysql_team_a,regions,2026-05-23 13:14:07

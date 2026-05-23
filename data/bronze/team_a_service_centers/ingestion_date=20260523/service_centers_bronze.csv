@@ -1,0 +1,21 @@
+service_center_id,service_center_name,region_id,city,capacity_per_day,opening_time,closing_time,active_flag,_source_system,_source_table,_ingested_at_utc
+SC001,Ford Manchester Service Hub 1,R001,Manchester,35,0 days 08:00:00,0 days 18:00:00,Y,mysql_team_a,service_centers,2026-05-23 13:14:07
+SC002,Ford London Service Hub 1,R002,London,18,0 days 08:00:00,0 days 18:00:00,Y,mysql_team_a,service_centers,2026-05-23 13:14:07
+SC003,Ford Birmingham Service Hub 1,R003,Birmingham,18,0 days 08:00:00,0 days 18:00:00,Y,mysql_team_a,service_centers,2026-05-23 13:14:07
+SC004,Ford Glasgow Service Hub 1,R004,Glasgow,35,0 days 08:00:00,0 days 18:00:00,Y,mysql_team_a,service_centers,2026-05-23 13:14:07
+SC005,Ford Cardiff Service Hub 1,R005,Cardiff,22,0 days 08:00:00,0 days 18:00:00,Y,mysql_team_a,service_centers,2026-05-23 13:14:07
+SC006,Ford Dublin Service Hub 1,R006,Dublin,20,0 days 08:00:00,0 days 18:00:00,Y,mysql_team_a,service_centers,2026-05-23 13:14:07
+SC007,Ford Norwich Service Hub 1,R007,Norwich,20,0 days 08:00:00,0 days 18:00:00,Y,mysql_team_a,service_centers,2026-05-23 13:14:07
+SC008,Ford Bristol Service Hub 1,R008,Bristol,20,0 days 08:00:00,0 days 18:00:00,Y,mysql_team_a,service_centers,2026-05-23 13:14:07
+SC009,Ford Newcastle Service Hub 1,R009,Newcastle,35,0 days 08:00:00,0 days 18:00:00,Y,mysql_team_a,service_centers,2026-05-23 13:14:07
+SC010,Ford Exeter Service Hub 1,R010,Exeter,18,0 days 08:00:00,0 days 18:00:00,Y,mysql_team_a,service_centers,2026-05-23 13:14:07
+SC011,Ford Manchester Service Hub 2,R001,Manchester,35,0 days 08:00:00,0 days 18:00:00,Y,mysql_team_a,service_centers,2026-05-23 13:14:07
+SC012,Ford London Service Hub 2,R002,London,35,0 days 08:00:00,0 days 18:00:00,Y,mysql_team_a,service_centers,2026-05-23 13:14:07
+SC013,Ford Birmingham Service Hub 2,R003,Birmingham,30,0 days 08:00:00,0 days 18:00:00,Y,mysql_team_a,service_centers,2026-05-23 13:14:07
+SC014,Ford Glasgow Service Hub 2,R004,Glasgow,18,0 days 08:00:00,0 days 18:00:00,Y,mysql_team_a,service_centers,2026-05-23 13:14:07
+SC015,Ford Cardiff Service Hub 2,R005,Cardiff,30,0 days 08:00:00,0 days 18:00:00,Y,mysql_team_a,service_centers,2026-05-23 13:14:07
+SC016,Ford Dublin Service Hub 2,R006,Dublin,25,0 days 08:00:00,0 days 18:00:00,Y,mysql_team_a,service_centers,2026-05-23 13:14:07
+SC017,Ford Norwich Service Hub 2,R007,Norwich,18,0 days 08:00:00,0 days 18:00:00,Y,mysql_team_a,service_centers,2026-05-23 13:14:07
+SC018,Ford Bristol Service Hub 2,R008,Bristol,18,0 days 08:00:00,0 days 18:00:00,Y,mysql_team_a,service_centers,2026-05-23 13:14:07
+SC019,Ford Newcastle Service Hub 2,R009,Newcastle,18,0 days 08:00:00,0 days 18:00:00,Y,mysql_team_a,service_centers,2026-05-23 13:14:07
+SC020,Ford Exeter Service Hub 2,R010,Exeter,20,0 days 08:00:00,0 days 18:00:00,Y,mysql_team_a,service_centers,2026-05-23 13:14:07

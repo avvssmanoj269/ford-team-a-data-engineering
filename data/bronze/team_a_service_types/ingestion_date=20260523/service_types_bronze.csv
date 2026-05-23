@@ -1,0 +1,11 @@
+service_type_id,service_type_name,standard_duration_mins,base_price,requires_parts,_source_system,_source_table,_ingested_at_utc
+ST001,Oil Change,60,79.99,Y,mysql_team_a,service_types,2026-05-23 13:14:07
+ST002,Full Service,180,249.99,Y,mysql_team_a,service_types,2026-05-23 13:14:07
+ST003,MOT Check,75,54.99,N,mysql_team_a,service_types,2026-05-23 13:14:07
+ST004,Brake Inspection,90,119.99,Y,mysql_team_a,service_types,2026-05-23 13:14:07
+ST005,Battery Replacement,45,159.99,Y,mysql_team_a,service_types,2026-05-23 13:14:07
+ST006,Tyre Replacement,80,189.99,Y,mysql_team_a,service_types,2026-05-23 13:14:07
+ST007,Engine Diagnostics,120,139.99,N,mysql_team_a,service_types,2026-05-23 13:14:07
+ST008,Software Update,60,39.99,N,mysql_team_a,service_types,2026-05-23 13:14:07
+ST009,Air Conditioning Service,90,109.99,Y,mysql_team_a,service_types,2026-05-23 13:14:07
+ST010,Warranty Inspection,100,0.0,N,mysql_team_a,service_types,2026-05-23 13:14:07

@@ -1,0 +1,1056 @@
+event_id,booking_id,old_status,new_status,event_timestamp,event_source,reason_code,comments,_source_system,_source_table,_ingested_at_utc
+EVT0000001,BKG000001,,Created,2025-09-13T12:31:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000002,BKG000001,Created,Confirmed,2025-09-13T14:31:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000003,BKG000002,,Created,2025-01-25T08:18:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000004,BKG000002,Created,Confirmed,2025-01-25T23:18:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000005,BKG000003,,Created,2026-03-28T12:46:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000006,BKG000003,Created,Confirmed,2026-03-28T16:46:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000007,BKG000004,,Created,2025-02-07T14:32:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000008,BKG000004,Created,Confirmed,2025-02-08T00:32:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000009,BKG000005,,Created,2025-10-13T13:48:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000010,BKG000005,Created,Confirmed,2025-10-14T08:48:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000011,BKG000006,,Created,2026-01-01T13:51:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000012,BKG000006,Created,Confirmed,2026-01-02T03:51:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000013,BKG000007,,Created,2025-11-12T19:53:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000014,BKG000007,Created,Confirmed,2025-11-13T17:53:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000015,BKG000008,,Created,2025-07-08T13:43:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000016,BKG000008,Created,Confirmed,2025-07-08T23:43:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000017,BKG000008,Confirmed,Rescheduled,2025-07-11T16:43:00,agent,NO_SLOT_AVAILABLE,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000018,BKG000009,,Created,2026-01-05T08:37:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000019,BKG000009,Created,Confirmed,2026-01-05T11:37:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000020,BKG000010,,Created,2025-04-08T08:28:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000021,BKG000010,Created,Confirmed,2025-04-09T05:28:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000022,BKG000011,,Created,2025-09-23T11:35:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000023,BKG000011,Created,Confirmed,2025-09-23T13:35:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000024,BKG000011,Confirmed,Rescheduled,2025-09-26T05:35:00,customer,PAYMENT_PENDING,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000025,BKG000012,,Created,2025-10-07T13:43:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000026,BKG000012,Created,Confirmed,2025-10-07T15:43:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000027,BKG000013,,Created,2025-12-27T11:44:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000028,BKG000013,Created,Confirmed,2025-12-28T00:44:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000029,BKG000014,,Created,2026-04-04T14:52:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000030,BKG000014,Created,Confirmed,2026-04-05T03:52:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000031,BKG000014,Confirmed,Rescheduled,2026-04-05T17:52:00,customer,DUPLICATE_BOOKING,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000032,BKG000015,,Created,2025-12-02T12:47:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000033,BKG000015,Created,Confirmed,2025-12-03T09:47:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000034,BKG000016,,Created,2025-05-05T08:42:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000035,BKG000016,Created,Confirmed,2025-05-06T00:42:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000036,BKG000017,,Created,2025-12-15T20:08:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000037,BKG000017,Created,Confirmed,2025-12-16T08:08:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000038,BKG000017,Confirmed,Rescheduled,2025-12-18T20:08:00,customer,DUPLICATE_BOOKING,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000039,BKG000018,,Created,2025-05-27T18:03:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000040,BKG000018,Created,Confirmed,2025-05-28T03:03:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000041,BKG000019,,Created,2026-03-05T14:50:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000042,BKG000019,Created,Confirmed,2026-03-06T02:50:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000043,BKG000020,,Created,2025-08-21T18:34:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000044,BKG000020,Created,Confirmed,2025-08-21T21:34:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000045,BKG000021,,Created,2025-03-25T19:29:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000046,BKG000021,Created,Confirmed,2025-03-26T17:29:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000047,BKG000022,,Created,2026-02-28T14:32:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000048,BKG000022,Created,Confirmed,2026-03-01T07:32:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000049,BKG000023,,Created,2025-05-14T14:15:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000050,BKG000023,Created,Confirmed,2025-05-15T04:15:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000051,BKG000024,,Created,2025-02-01T18:07:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000052,BKG000024,Created,Confirmed,2025-02-01T23:07:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000053,BKG000025,,Created,2025-04-23T10:30:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000054,BKG000025,Created,Confirmed,2025-04-24T03:30:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000055,BKG000026,,Created,2025-09-27T15:33:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000056,BKG000027,,Created,2025-03-26T13:54:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000057,BKG000027,Created,Confirmed,2025-03-26T15:54:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000058,BKG000028,,Created,2025-03-09T16:26:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000059,BKG000028,Created,Confirmed,2025-03-09T20:26:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000060,BKG000029,,Created,2026-01-17T11:37:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000061,BKG000030,,Created,2025-05-27T14:11:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000062,BKG000030,Created,Confirmed,2025-05-28T09:11:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000063,BKG000031,,Created,2025-12-16T18:55:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000064,BKG000031,Created,Confirmed,2025-12-17T18:55:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000065,BKG000032,,Created,2026-01-23T08:19:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000066,BKG000032,Created,Confirmed,2026-01-23T21:19:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000067,BKG000033,,Created,2025-06-27T10:17:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000068,BKG000033,Created,Confirmed,2025-06-28T09:17:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000069,BKG000033,Confirmed,Rescheduled,2025-06-30T03:17:00,agent,PAYMENT_PENDING,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000070,BKG000034,,Created,2025-02-21T17:02:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000071,BKG000034,Created,Confirmed,2025-02-22T00:02:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000072,BKG000035,,Created,2026-01-22T20:03:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000073,BKG000035,Created,Confirmed,2026-01-23T18:03:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000074,BKG000036,,Created,2026-03-25T10:42:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000075,BKG000036,Created,Confirmed,2026-03-25T11:42:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000076,BKG000037,,Created,2025-01-25T13:41:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000077,BKG000037,Created,Confirmed,2025-01-25T19:41:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000078,BKG000038,,Created,2026-01-22T16:30:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000079,BKG000038,Created,Confirmed,2026-01-23T14:30:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000080,BKG000038,Confirmed,Cancelled,2026-01-25T07:30:00,agent,CUSTOMER_REQUEST,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000081,BKG000039,,Created,2025-07-18T11:16:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000082,BKG000039,Created,Confirmed,2025-07-18T16:16:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000083,BKG000040,,Created,2025-07-13T18:38:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000084,BKG000040,Created,Confirmed,2025-07-13T19:38:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000085,BKG000040,Confirmed,Cancelled,2025-07-14T22:38:00,customer,NO_SLOT_AVAILABLE,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000086,BKG000041,,Created,2026-05-05T08:13:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000087,BKG000041,Created,Confirmed,2026-05-06T05:13:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000088,BKG000041,Confirmed,Rescheduled,2026-05-06T20:13:00,agent,DUPLICATE_BOOKING,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000089,BKG000042,,Created,2026-02-02T12:24:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000090,BKG000042,Created,Confirmed,2026-02-02T13:24:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000091,BKG000043,,Created,2026-02-16T19:30:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000092,BKG000043,Created,Confirmed,2026-02-17T19:30:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000093,BKG000043,Confirmed,Cancelled,2026-02-20T10:30:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000094,BKG000044,,Created,2025-05-14T16:59:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000095,BKG000044,Created,Confirmed,2025-05-14T23:59:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000096,BKG000045,,Created,2025-05-12T20:52:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000097,BKG000045,Created,Confirmed,2025-05-13T07:52:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000098,BKG000045,Confirmed,Rescheduled,2025-05-14T10:52:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000099,BKG000046,,Created,2025-04-05T16:41:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000100,BKG000046,Created,Confirmed,2025-04-05T18:41:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000101,BKG000047,,Created,2025-12-29T10:00:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000102,BKG000047,Created,Confirmed,2025-12-30T03:00:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000103,BKG000048,,Created,2025-09-30T16:26:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000104,BKG000049,,Created,2026-04-16T09:33:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000105,BKG000049,Created,Confirmed,2026-04-16T23:33:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000106,BKG000050,,Created,2025-07-11T14:29:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000107,BKG000050,Created,Confirmed,2025-07-12T11:29:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000108,BKG000050,Confirmed,Rescheduled,2025-07-15T03:29:00,customer,DUPLICATE_BOOKING,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000109,BKG000051,,Created,2025-07-13T16:30:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000110,BKG000051,Created,Confirmed,2025-07-13T17:30:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000111,BKG000052,,Created,2026-04-04T16:58:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000112,BKG000052,Created,Confirmed,2026-04-05T08:58:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000113,BKG000053,,Created,2025-04-02T13:01:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000114,BKG000053,Created,Confirmed,2025-04-03T06:01:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000115,BKG000054,,Created,2025-12-13T16:21:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000116,BKG000054,Created,Confirmed,2025-12-13T21:21:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000117,BKG000055,,Created,2025-04-29T09:21:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000118,BKG000055,Created,Confirmed,2025-04-30T07:21:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000119,BKG000055,Confirmed,Rescheduled,2025-05-02T22:21:00,customer,CUSTOMER_REQUEST,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000120,BKG000056,,Created,2025-10-11T14:27:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000121,BKG000056,Created,Confirmed,2025-10-11T19:27:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000122,BKG000057,,Created,2025-05-18T10:24:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000123,BKG000057,Created,Confirmed,2025-05-19T06:24:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000124,BKG000058,,Created,2025-07-04T20:17:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000125,BKG000058,Created,Confirmed,2025-07-05T12:17:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000126,BKG000059,,Created,2025-02-15T13:35:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000127,BKG000059,Created,Confirmed,2025-02-16T07:35:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000128,BKG000060,,Created,2026-01-07T16:57:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000129,BKG000060,Created,Confirmed,2026-01-08T01:57:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000130,BKG000061,,Created,2025-09-10T10:04:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000131,BKG000061,Created,Confirmed,2025-09-11T03:04:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000132,BKG000062,,Created,2026-01-05T18:31:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000133,BKG000062,Created,Confirmed,2026-01-06T08:31:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000134,BKG000063,,Created,2026-02-16T13:28:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000135,BKG000063,Created,Confirmed,2026-02-17T07:28:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000136,BKG000064,,Created,2025-04-01T14:20:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000137,BKG000064,Created,Confirmed,2025-04-02T01:20:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000138,BKG000065,,Created,2025-02-28T17:12:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000139,BKG000065,Created,Confirmed,2025-02-28T22:12:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000140,BKG000066,,Created,2026-02-24T20:50:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000141,BKG000066,Created,Confirmed,2026-02-25T11:50:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000142,BKG000067,,Created,2025-02-07T15:38:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000143,BKG000067,Created,Confirmed,2025-02-08T09:38:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000144,BKG000068,,Created,2025-02-25T20:15:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000145,BKG000068,Created,Confirmed,2025-02-26T17:15:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000146,BKG000069,,Created,2025-01-06T09:16:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000147,BKG000069,Created,Confirmed,2025-01-06T15:16:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000148,BKG000070,,Created,2025-08-26T20:43:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000149,BKG000070,Created,Confirmed,2025-08-27T20:43:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000150,BKG000071,,Created,2026-03-02T19:09:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000151,BKG000071,Created,Confirmed,2026-03-03T06:09:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000152,BKG000072,,Created,2025-08-13T19:44:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000153,BKG000072,Created,Confirmed,2025-08-14T10:44:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000154,BKG000073,,Created,2026-04-22T19:15:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000155,BKG000073,Created,Confirmed,2026-04-23T11:15:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000156,BKG000074,,Created,2025-11-19T10:11:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000157,BKG000074,Created,Confirmed,2025-11-19T13:11:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000158,BKG000075,,Created,2025-04-16T12:48:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000159,BKG000075,Created,Confirmed,2025-04-17T00:48:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000160,BKG000076,,Created,2025-05-15T18:55:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000161,BKG000076,Created,Confirmed,2025-05-16T02:55:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000162,BKG000077,,Created,2026-03-09T15:39:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000163,BKG000077,Created,Confirmed,2026-03-10T05:39:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000164,BKG000077,Confirmed,Cancelled,2026-03-13T10:39:00,agent,NO_SLOT_AVAILABLE,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000165,BKG000078,,Created,2025-03-01T10:23:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000166,BKG000078,Created,Confirmed,2025-03-02T09:23:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000167,BKG000079,,Created,2025-11-22T16:44:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000168,BKG000079,Created,Confirmed,2025-11-23T03:44:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000169,BKG000080,,Created,2026-03-20T13:00:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000170,BKG000080,Created,Confirmed,2026-03-20T15:00:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000171,BKG000081,,Created,2025-12-30T15:31:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000172,BKG000081,Created,Confirmed,2025-12-31T10:31:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000173,BKG000082,,Created,2025-03-28T20:29:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000174,BKG000082,Created,Confirmed,2025-03-29T09:29:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000175,BKG000083,,Created,2025-08-06T09:47:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000176,BKG000083,Created,Confirmed,2025-08-06T10:47:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000177,BKG000084,,Created,2026-02-02T20:15:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000178,BKG000084,Created,Confirmed,2026-02-03T11:15:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000179,BKG000084,Confirmed,Cancelled,2026-02-06T18:15:00,agent,NO_SLOT_AVAILABLE,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000180,BKG000085,,Created,2026-02-06T11:52:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000181,BKG000085,Created,Confirmed,2026-02-06T14:52:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000182,BKG000085,Confirmed,Cancelled,2026-02-10T08:52:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000183,BKG000086,,Created,2025-05-29T17:17:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000184,BKG000086,Created,Confirmed,2025-05-30T00:17:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000185,BKG000086,Confirmed,Rescheduled,2025-06-02T11:17:00,agent,CUSTOMER_REQUEST,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000186,BKG000087,,Created,2025-05-08T10:45:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000187,BKG000087,Created,Confirmed,2025-05-09T04:45:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000188,BKG000087,Confirmed,Cancelled,2025-05-10T17:45:00,agent,CUSTOMER_REQUEST,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000189,BKG000088,,Created,2025-02-08T18:50:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000190,BKG000088,Created,Confirmed,2025-02-09T03:50:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000191,BKG000089,,Created,2026-03-21T20:54:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000192,BKG000089,Created,Confirmed,2026-03-22T17:54:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000193,BKG000090,,Created,2025-09-11T12:20:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000194,BKG000090,Created,Confirmed,2025-09-12T07:20:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000195,BKG000091,,Created,2025-02-20T18:50:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000196,BKG000092,,Created,2026-03-28T18:19:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000197,BKG000092,Created,Confirmed,2026-03-29T18:19:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000198,BKG000092,Confirmed,Cancelled,2026-03-31T15:19:00,agent,DUPLICATE_BOOKING,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000199,BKG000093,,Created,2025-01-27T14:40:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000200,BKG000093,Created,Confirmed,2025-01-27T18:40:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000201,BKG000094,,Created,2025-02-09T10:37:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000202,BKG000094,Created,Confirmed,2025-02-10T01:37:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000203,BKG000095,,Created,2025-09-02T09:14:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000204,BKG000095,Created,Confirmed,2025-09-02T23:14:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000205,BKG000096,,Created,2026-02-01T20:55:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000206,BKG000096,Created,Confirmed,2026-02-02T10:55:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000207,BKG000097,,Created,2026-01-05T11:40:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000208,BKG000097,Created,Confirmed,2026-01-06T02:40:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000209,BKG000097,Confirmed,Cancelled,2026-01-08T11:40:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000210,BKG000098,,Created,2025-10-29T19:24:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000211,BKG000098,Created,Confirmed,2025-10-30T16:24:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000212,BKG000098,Confirmed,Rescheduled,2025-11-02T04:24:00,agent,NO_SLOT_AVAILABLE,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000213,BKG000099,,Created,2026-02-03T19:01:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000214,BKG000099,Created,Confirmed,2026-02-04T11:01:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000215,BKG000100,,Created,2025-09-11T14:07:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000216,BKG000100,Created,Confirmed,2025-09-12T13:07:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000217,BKG000101,,Created,2025-07-18T17:26:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000218,BKG000101,Created,Confirmed,2025-07-18T19:26:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000219,BKG000102,,Created,2025-04-21T08:59:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000220,BKG000102,Created,Confirmed,2025-04-22T04:59:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000221,BKG000102,Confirmed,Rescheduled,2025-04-22T23:59:00,customer,CUSTOMER_REQUEST,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000222,BKG000103,,Created,2025-02-12T18:34:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000223,BKG000103,Created,Confirmed,2025-02-12T22:34:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000224,BKG000104,,Created,2025-07-20T17:40:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000225,BKG000104,Created,Confirmed,2025-07-21T03:40:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000226,BKG000105,,Created,2025-08-21T17:38:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000227,BKG000105,Created,Confirmed,2025-08-21T22:38:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000228,BKG000106,,Created,2026-05-03T13:33:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000229,BKG000106,Created,Confirmed,2026-05-03T23:33:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000230,BKG000107,,Created,2025-06-21T20:27:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000231,BKG000107,Created,Confirmed,2025-06-22T20:27:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000232,BKG000108,,Created,2026-03-16T17:10:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000233,BKG000108,Created,Confirmed,2026-03-17T11:10:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000234,BKG000109,,Created,2025-05-06T08:30:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000235,BKG000109,Created,Confirmed,2025-05-06T22:30:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000236,BKG000110,,Created,2025-08-02T19:20:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000237,BKG000110,Created,Confirmed,2025-08-03T06:20:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000238,BKG000110,Confirmed,Cancelled,2025-08-06T08:20:00,customer,DUPLICATE_BOOKING,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000239,BKG000111,,Created,2026-02-16T16:02:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000240,BKG000112,,Created,2025-01-05T13:12:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000241,BKG000112,Created,Confirmed,2025-01-06T13:12:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000242,BKG000113,,Created,2025-03-19T08:59:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000243,BKG000114,,Created,2025-02-23T11:33:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000244,BKG000114,Created,Confirmed,2025-02-23T19:33:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000245,BKG000115,,Created,2025-12-25T13:29:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000246,BKG000115,Created,Confirmed,2025-12-26T11:29:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000247,BKG000116,,Created,2025-05-02T12:16:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000248,BKG000116,Created,Confirmed,2025-05-02T18:16:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000249,BKG000116,Confirmed,Rescheduled,2025-05-05T04:16:00,customer,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000250,BKG000117,,Created,2026-04-29T11:08:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000251,BKG000117,Created,Confirmed,2026-04-30T06:08:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000252,BKG000118,,Created,2026-05-09T20:13:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000253,BKG000118,Created,Confirmed,2026-05-10T00:13:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000254,BKG000119,,Created,2025-04-21T13:09:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000255,BKG000119,Created,Confirmed,2025-04-21T20:09:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000256,BKG000120,,Created,2025-01-16T14:54:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000257,BKG000120,Created,Confirmed,2025-01-17T08:54:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000258,BKG000121,,Created,2025-01-07T08:53:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000259,BKG000121,Created,Confirmed,2025-01-08T00:53:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000260,BKG000122,,Created,2025-04-12T18:28:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000261,BKG000122,Created,Confirmed,2025-04-13T00:28:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000262,BKG000123,,Created,2026-02-25T19:25:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000263,BKG000124,,Created,2025-08-17T10:02:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000264,BKG000124,Created,Confirmed,2025-08-17T19:02:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000265,BKG000125,,Created,2025-07-16T10:26:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000266,BKG000125,Created,Confirmed,2025-07-17T04:26:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000267,BKG000126,,Created,2025-10-06T20:31:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000268,BKG000126,Created,Confirmed,2025-10-07T02:31:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000269,BKG000126,Confirmed,Cancelled,2025-10-08T08:31:00,customer,NO_SLOT_AVAILABLE,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000270,BKG000127,,Created,2025-11-02T11:01:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000271,BKG000128,,Created,2025-12-03T11:17:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000272,BKG000128,Created,Confirmed,2025-12-03T17:17:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000273,BKG000128,Confirmed,Cancelled,2025-12-04T19:17:00,agent,PAYMENT_PENDING,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000274,BKG000129,,Created,2025-05-02T17:20:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000275,BKG000129,Created,Confirmed,2025-05-03T07:20:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000276,BKG000129,Confirmed,Cancelled,2025-05-05T03:20:00,agent,NO_SLOT_AVAILABLE,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000277,BKG000130,,Created,2025-03-31T15:02:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000278,BKG000131,,Created,2026-02-17T10:21:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000279,BKG000131,Created,Confirmed,2026-02-18T02:21:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000280,BKG000131,Confirmed,Cancelled,2026-02-19T01:21:00,agent,DUPLICATE_BOOKING,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000281,BKG000132,,Created,2026-05-07T09:23:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000282,BKG000132,Created,Confirmed,2026-05-07T12:23:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000283,BKG000133,,Created,2025-11-29T13:11:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000284,BKG000133,Created,Confirmed,2025-11-30T10:11:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000285,BKG000134,,Created,2026-01-09T08:44:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000286,BKG000134,Created,Confirmed,2026-01-10T02:44:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000287,BKG000134,Confirmed,Cancelled,2026-01-11T16:44:00,customer,DUPLICATE_BOOKING,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000288,BKG000135,,Created,2026-04-25T15:09:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000289,BKG000135,Created,Confirmed,2026-04-26T12:09:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000290,BKG000136,,Created,2025-01-06T12:13:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000291,BKG000136,Created,Confirmed,2025-01-07T06:13:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000292,BKG000137,,Created,2026-01-11T14:10:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000293,BKG000137,Created,Confirmed,2026-01-12T08:10:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000294,BKG000138,,Created,2025-03-25T15:04:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000295,BKG000138,Created,Confirmed,2025-03-26T06:04:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000296,BKG000139,,Created,2025-03-24T19:04:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000297,BKG000139,Created,Confirmed,2025-03-24T21:04:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000298,BKG000140,,Created,2025-03-22T08:06:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000299,BKG000140,Created,Confirmed,2025-03-23T06:06:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000300,BKG000141,,Created,2025-02-19T08:25:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000301,BKG000141,Created,Confirmed,2025-02-20T03:25:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000302,BKG000142,,Created,2025-04-13T09:01:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000303,BKG000142,Created,Confirmed,2025-04-14T09:01:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000304,BKG000143,,Created,2025-09-08T18:16:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000305,BKG000143,Created,Confirmed,2025-09-09T07:16:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000306,BKG000144,,Created,2025-01-23T12:28:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000307,BKG000144,Created,Confirmed,2025-01-24T02:28:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000308,BKG000145,,Created,2026-05-13T20:37:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000309,BKG000145,Created,Confirmed,2026-05-14T17:37:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000310,BKG000146,,Created,2025-02-10T14:57:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000311,BKG000146,Created,Confirmed,2025-02-10T22:57:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000312,BKG000147,,Created,2026-02-18T11:08:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000313,BKG000147,Created,Confirmed,2026-02-19T02:08:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000314,BKG000148,,Created,2025-07-18T16:25:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000315,BKG000148,Created,Confirmed,2025-07-19T13:25:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000316,BKG000148,Confirmed,Cancelled,2025-07-22T05:25:00,customer,DUPLICATE_BOOKING,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000317,BKG000149,,Created,2025-03-17T17:37:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000318,BKG000149,Created,Confirmed,2025-03-18T06:37:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000319,BKG000149,Confirmed,Rescheduled,2025-03-19T03:37:00,customer,PAYMENT_PENDING,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000320,BKG000150,,Created,2025-12-02T15:36:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000321,BKG000151,,Created,2025-12-20T11:03:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000322,BKG000151,Created,Confirmed,2025-12-21T00:03:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000323,BKG000151,Confirmed,Rescheduled,2025-12-21T13:03:00,customer,NO_SLOT_AVAILABLE,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000324,BKG000152,,Created,2026-03-16T19:43:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000325,BKG000152,Created,Confirmed,2026-03-16T20:43:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000326,BKG000152,Confirmed,Rescheduled,2026-03-17T22:43:00,agent,CUSTOMER_REQUEST,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000327,BKG000153,,Created,2025-11-06T18:05:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000328,BKG000153,Created,Confirmed,2025-11-07T17:05:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000329,BKG000154,,Created,2025-02-03T12:45:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000330,BKG000154,Created,Confirmed,2025-02-04T00:45:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000331,BKG000155,,Created,2025-01-17T15:03:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000332,BKG000155,Created,Confirmed,2025-01-18T14:03:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000333,BKG000156,,Created,2025-05-04T13:31:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000334,BKG000156,Created,Confirmed,2025-05-05T10:31:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000335,BKG000157,,Created,2025-05-26T08:24:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000336,BKG000157,Created,Confirmed,2025-05-27T03:24:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000337,BKG000158,,Created,2025-09-20T08:55:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000338,BKG000158,Created,Confirmed,2025-09-21T06:55:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000339,BKG000159,,Created,2025-12-31T19:41:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000340,BKG000159,Created,Confirmed,2026-01-01T19:41:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000341,BKG000160,,Created,2025-12-13T16:52:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000342,BKG000160,Created,Confirmed,2025-12-14T11:52:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000343,BKG000161,,Created,2025-02-02T13:17:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000344,BKG000161,Created,Confirmed,2025-02-03T11:17:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000345,BKG000161,Confirmed,Cancelled,2025-02-06T10:17:00,agent,DUPLICATE_BOOKING,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000346,BKG000162,,Created,2025-12-05T13:43:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000347,BKG000162,Created,Confirmed,2025-12-06T00:43:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000348,BKG000163,,Created,2025-10-26T19:36:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000349,BKG000163,Created,Confirmed,2025-10-26T23:36:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000350,BKG000164,,Created,2025-05-31T09:30:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000351,BKG000164,Created,Confirmed,2025-06-01T02:30:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000352,BKG000165,,Created,2026-01-17T12:26:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000353,BKG000165,Created,Confirmed,2026-01-17T21:26:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000354,BKG000166,,Created,2025-08-30T11:32:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000355,BKG000166,Created,Confirmed,2025-08-30T12:32:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000356,BKG000166,Confirmed,Cancelled,2025-09-01T12:32:00,agent,NO_SLOT_AVAILABLE,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000357,BKG000167,,Created,2025-04-13T13:26:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000358,BKG000167,Created,Confirmed,2025-04-13T16:26:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000359,BKG000168,,Created,2025-01-03T15:17:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000360,BKG000168,Created,Confirmed,2025-01-04T02:17:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000361,BKG000169,,Created,2025-11-21T14:25:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000362,BKG000169,Created,Confirmed,2025-11-21T15:25:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000363,BKG000169,Confirmed,Rescheduled,2025-11-24T22:25:00,customer,NO_SLOT_AVAILABLE,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000364,BKG000170,,Created,2026-01-23T16:12:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000365,BKG000170,Created,Confirmed,2026-01-24T08:12:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000366,BKG000171,,Created,2025-09-15T17:19:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000367,BKG000172,,Created,2025-06-25T15:22:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000368,BKG000172,Created,Confirmed,2025-06-26T08:22:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000369,BKG000173,,Created,2025-10-29T16:10:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000370,BKG000173,Created,Confirmed,2025-10-29T20:10:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000371,BKG000174,,Created,2025-01-25T19:07:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000372,BKG000174,Created,Confirmed,2025-01-25T21:07:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000373,BKG000175,,Created,2025-06-04T14:42:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000374,BKG000175,Created,Confirmed,2025-06-05T13:42:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000375,BKG000176,,Created,2026-02-06T09:31:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000376,BKG000176,Created,Confirmed,2026-02-07T00:31:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000377,BKG000177,,Created,2025-01-21T16:31:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000378,BKG000177,Created,Confirmed,2025-01-21T19:31:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000379,BKG000178,,Created,2026-03-04T17:42:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000380,BKG000178,Created,Confirmed,2026-03-05T03:42:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000381,BKG000179,,Created,2026-05-16T12:16:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000382,BKG000180,,Created,2025-02-18T20:56:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000383,BKG000181,,Created,2026-03-26T19:05:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000384,BKG000181,Created,Confirmed,2026-03-27T15:05:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000385,BKG000181,Confirmed,Cancelled,2026-03-30T06:05:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000386,BKG000182,,Created,2025-12-20T15:51:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000387,BKG000182,Created,Confirmed,2025-12-21T02:51:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000388,BKG000183,,Created,2026-04-12T17:30:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000389,BKG000183,Created,Confirmed,2026-04-13T12:30:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000390,BKG000184,,Created,2025-02-27T14:28:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000391,BKG000185,,Created,2025-08-10T18:46:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000392,BKG000185,Created,Confirmed,2025-08-11T14:46:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000393,BKG000186,,Created,2026-03-13T15:55:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000394,BKG000187,,Created,2025-10-09T18:24:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000395,BKG000187,Created,Confirmed,2025-10-10T06:24:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000396,BKG000187,Confirmed,Cancelled,2025-10-13T08:24:00,agent,NO_SLOT_AVAILABLE,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000397,BKG000188,,Created,2025-06-11T09:31:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000398,BKG000188,Created,Confirmed,2025-06-11T11:31:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000399,BKG000189,,Created,2026-04-01T16:35:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000400,BKG000189,Created,Confirmed,2026-04-02T09:35:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000401,BKG000190,,Created,2025-10-14T20:39:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000402,BKG000190,Created,Confirmed,2025-10-15T01:39:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000403,BKG000191,,Created,2025-07-01T18:51:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000404,BKG000191,Created,Confirmed,2025-07-02T04:51:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000405,BKG000192,,Created,2025-02-24T12:39:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000406,BKG000192,Created,Confirmed,2025-02-24T14:39:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000407,BKG000193,,Created,2025-01-24T18:53:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000408,BKG000193,Created,Confirmed,2025-01-25T06:53:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000409,BKG000194,,Created,2025-09-29T19:03:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000410,BKG000194,Created,Confirmed,2025-09-29T22:03:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000411,BKG000194,Confirmed,Cancelled,2025-10-01T20:03:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000412,BKG000195,,Created,2025-12-03T17:38:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000413,BKG000195,Created,Confirmed,2025-12-04T13:38:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000414,BKG000196,,Created,2026-05-12T12:28:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000415,BKG000196,Created,Confirmed,2026-05-12T18:28:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000416,BKG000197,,Created,2025-11-16T19:18:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000417,BKG000197,Created,Confirmed,2025-11-17T11:18:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000418,BKG000197,Confirmed,Rescheduled,2025-11-17T20:18:00,customer,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000419,BKG000198,,Created,2025-10-26T17:42:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000420,BKG000198,Created,Confirmed,2025-10-27T01:42:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000421,BKG000199,,Created,2025-03-16T08:42:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000422,BKG000199,Created,Confirmed,2025-03-16T15:42:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000423,BKG000200,,Created,2026-01-21T16:02:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000424,BKG000200,Created,Confirmed,2026-01-22T04:02:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000425,BKG000200,Confirmed,Cancelled,2026-01-23T02:02:00,agent,NO_SLOT_AVAILABLE,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000426,BKG000201,,Created,2025-12-21T18:03:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000427,BKG000201,Created,Confirmed,2025-12-22T09:03:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000428,BKG000202,,Created,2026-03-01T11:58:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000429,BKG000202,Created,Confirmed,2026-03-01T12:58:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000430,BKG000203,,Created,2025-04-06T10:47:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000431,BKG000203,Created,Confirmed,2025-04-06T16:47:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000432,BKG000204,,Created,2025-01-03T13:29:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000433,BKG000205,,Created,2025-02-07T20:45:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000434,BKG000205,Created,Confirmed,2025-02-08T14:45:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000435,BKG000206,,Created,2025-02-17T13:14:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000436,BKG000206,Created,Confirmed,2025-02-17T14:14:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000437,BKG000207,,Created,2025-02-28T18:22:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000438,BKG000207,Created,Confirmed,2025-02-28T19:22:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000439,BKG000208,,Created,2025-05-12T16:46:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000440,BKG000209,,Created,2025-06-01T18:12:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000441,BKG000209,Created,Confirmed,2025-06-02T01:12:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000442,BKG000210,,Created,2026-03-19T18:27:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000443,BKG000210,Created,Confirmed,2026-03-20T06:27:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000444,BKG000211,,Created,2025-02-14T09:03:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000445,BKG000211,Created,Confirmed,2025-02-15T08:03:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000446,BKG000212,,Created,2025-08-19T18:25:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000447,BKG000212,Created,Confirmed,2025-08-19T23:25:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000448,BKG000213,,Created,2025-12-25T09:22:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000449,BKG000213,Created,Confirmed,2025-12-26T08:22:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000450,BKG000214,,Created,2025-08-31T10:34:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000451,BKG000214,Created,Confirmed,2025-09-01T07:34:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000452,BKG000215,,Created,2025-10-11T16:09:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000453,BKG000216,,Created,2025-04-19T14:57:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000454,BKG000216,Created,Confirmed,2025-04-19T19:57:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000455,BKG000217,,Created,2025-12-10T20:36:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000456,BKG000217,Created,Confirmed,2025-12-11T17:36:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000457,BKG000217,Confirmed,Cancelled,2025-12-12T13:36:00,agent,DUPLICATE_BOOKING,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000458,BKG000218,,Created,2025-02-20T11:46:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000459,BKG000218,Created,Confirmed,2025-02-20T17:46:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000460,BKG000218,Confirmed,Rescheduled,2025-02-24T05:46:00,agent,NO_SLOT_AVAILABLE,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000461,BKG000219,,Created,2026-04-06T11:20:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000462,BKG000219,Created,Confirmed,2026-04-07T10:20:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000463,BKG000220,,Created,2025-03-28T08:20:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000464,BKG000220,Created,Confirmed,2025-03-29T00:20:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000465,BKG000221,,Created,2025-08-17T13:49:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000466,BKG000221,Created,Confirmed,2025-08-17T20:49:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000467,BKG000222,,Created,2025-05-15T19:56:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000468,BKG000222,Created,Confirmed,2025-05-16T03:56:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000469,BKG000223,,Created,2025-10-06T16:30:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000470,BKG000223,Created,Confirmed,2025-10-07T06:30:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000471,BKG000224,,Created,2025-09-15T08:42:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000472,BKG000224,Created,Confirmed,2025-09-15T17:42:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000473,BKG000224,Confirmed,Cancelled,2025-09-17T02:42:00,customer,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000474,BKG000225,,Created,2025-10-17T17:42:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000475,BKG000225,Created,Confirmed,2025-10-18T01:42:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000476,BKG000226,,Created,2025-05-16T13:14:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000477,BKG000226,Created,Confirmed,2025-05-17T03:14:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000478,BKG000227,,Created,2025-11-29T13:06:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000479,BKG000227,Created,Confirmed,2025-11-30T03:06:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000480,BKG000228,,Created,2025-10-28T18:57:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000481,BKG000228,Created,Confirmed,2025-10-29T03:57:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000482,BKG000229,,Created,2026-02-10T15:56:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000483,BKG000229,Created,Confirmed,2026-02-11T06:56:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000484,BKG000230,,Created,2025-04-19T10:11:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000485,BKG000230,Created,Confirmed,2025-04-19T22:11:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000486,BKG000231,,Created,2025-09-03T11:37:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000487,BKG000231,Created,Confirmed,2025-09-03T20:37:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000488,BKG000232,,Created,2025-03-10T18:32:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000489,BKG000232,Created,Confirmed,2025-03-10T21:32:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000490,BKG000232,Confirmed,Cancelled,2025-03-11T23:32:00,customer,PAYMENT_PENDING,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000491,BKG000233,,Created,2025-11-03T17:40:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000492,BKG000233,Created,Confirmed,2025-11-04T03:40:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000493,BKG000233,Confirmed,Cancelled,2025-11-05T18:40:00,customer,PAYMENT_PENDING,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000494,BKG000234,,Created,2025-04-23T14:38:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000495,BKG000234,Created,Confirmed,2025-04-24T02:38:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000496,BKG000235,,Created,2025-04-28T14:24:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000497,BKG000235,Created,Confirmed,2025-04-29T06:24:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000498,BKG000236,,Created,2025-04-01T15:57:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000499,BKG000236,Created,Confirmed,2025-04-01T23:57:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000500,BKG000236,Confirmed,Cancelled,2025-04-05T04:57:00,customer,PAYMENT_PENDING,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000501,BKG000237,,Created,2026-04-05T20:43:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000502,BKG000237,Created,Confirmed,2026-04-06T07:43:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000503,BKG000238,,Created,2025-06-29T17:51:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000504,BKG000238,Created,Confirmed,2025-06-30T00:51:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000505,BKG000239,,Created,2025-05-12T11:00:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000506,BKG000239,Created,Confirmed,2025-05-12T23:00:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000507,BKG000240,,Created,2025-07-05T09:09:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000508,BKG000240,Created,Confirmed,2025-07-06T09:09:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000509,BKG000241,,Created,2025-12-15T14:48:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000510,BKG000241,Created,Confirmed,2025-12-16T01:48:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000511,BKG000242,,Created,2025-10-23T13:49:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000512,BKG000242,Created,Confirmed,2025-10-24T11:49:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000513,BKG000243,,Created,2026-02-07T13:51:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000514,BKG000243,Created,Confirmed,2026-02-08T08:51:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000515,BKG000244,,Created,2025-05-15T11:23:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000516,BKG000244,Created,Confirmed,2025-05-15T16:23:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000517,BKG000245,,Created,2025-08-13T08:12:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000518,BKG000245,Created,Confirmed,2025-08-13T15:12:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000519,BKG000246,,Created,2025-05-03T18:00:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000520,BKG000246,Created,Confirmed,2025-05-04T01:00:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000521,BKG000247,,Created,2025-09-23T08:47:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000522,BKG000247,Created,Confirmed,2025-09-24T03:47:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000523,BKG000247,Confirmed,Cancelled,2025-09-25T23:47:00,customer,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000524,BKG000248,,Created,2025-11-07T11:29:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000525,BKG000248,Created,Confirmed,2025-11-07T13:29:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000526,BKG000249,,Created,2025-09-15T12:21:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000527,BKG000249,Created,Confirmed,2025-09-15T19:21:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000528,BKG000249,Confirmed,Cancelled,2025-09-18T14:21:00,agent,PAYMENT_PENDING,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000529,BKG000250,,Created,2026-01-30T11:48:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000530,BKG000250,Created,Confirmed,2026-01-31T02:48:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000531,BKG000250,Confirmed,Rescheduled,2026-02-02T11:48:00,customer,DUPLICATE_BOOKING,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000532,BKG000251,,Created,2025-02-04T14:40:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000533,BKG000251,Created,Confirmed,2025-02-04T20:40:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000534,BKG000252,,Created,2025-05-28T09:25:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000535,BKG000253,,Created,2025-04-04T19:43:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000536,BKG000253,Created,Confirmed,2025-04-05T19:43:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000537,BKG000254,,Created,2026-03-04T11:53:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000538,BKG000254,Created,Confirmed,2026-03-04T16:53:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000539,BKG000255,,Created,2026-03-11T15:23:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000540,BKG000255,Created,Confirmed,2026-03-12T14:23:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000541,BKG000256,,Created,2026-01-20T17:08:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000542,BKG000256,Created,Confirmed,2026-01-21T12:08:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000543,BKG000257,,Created,2025-08-23T09:44:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000544,BKG000257,Created,Confirmed,2025-08-23T16:44:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000545,BKG000258,,Created,2025-11-10T12:11:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000546,BKG000258,Created,Confirmed,2025-11-10T15:11:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000547,BKG000259,,Created,2025-08-03T19:48:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000548,BKG000259,Created,Confirmed,2025-08-04T14:48:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000549,BKG000260,,Created,2026-02-21T09:46:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000550,BKG000260,Created,Confirmed,2026-02-22T04:46:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000551,BKG000260,Confirmed,Cancelled,2026-02-22T21:46:00,agent,PAYMENT_PENDING,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000552,BKG000261,,Created,2026-02-17T08:11:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000553,BKG000261,Created,Confirmed,2026-02-18T04:11:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000554,BKG000262,,Created,2025-07-23T09:44:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000555,BKG000263,,Created,2025-07-04T16:35:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000556,BKG000263,Created,Confirmed,2025-07-05T12:35:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000557,BKG000264,,Created,2025-06-16T18:32:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000558,BKG000264,Created,Confirmed,2025-06-17T16:32:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000559,BKG000265,,Created,2025-11-24T20:59:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000560,BKG000265,Created,Confirmed,2025-11-25T19:59:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000561,BKG000266,,Created,2025-06-10T13:41:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000562,BKG000266,Created,Confirmed,2025-06-10T22:41:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000563,BKG000267,,Created,2025-07-31T10:11:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000564,BKG000267,Created,Confirmed,2025-08-01T02:11:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000565,BKG000268,,Created,2025-02-18T09:59:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000566,BKG000268,Created,Confirmed,2025-02-18T12:59:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000567,BKG000269,,Created,2025-02-13T18:59:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000568,BKG000269,Created,Confirmed,2025-02-14T09:59:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000569,BKG000270,,Created,2025-01-15T08:42:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000570,BKG000270,Created,Confirmed,2025-01-16T01:42:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000571,BKG000270,Confirmed,Cancelled,2025-01-18T20:42:00,customer,DUPLICATE_BOOKING,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000572,BKG000271,,Created,2025-10-30T17:29:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000573,BKG000271,Created,Confirmed,2025-10-31T17:29:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000574,BKG000272,,Created,2025-06-07T13:26:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000575,BKG000272,Created,Confirmed,2025-06-07T15:26:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000576,BKG000273,,Created,2025-10-01T08:44:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000577,BKG000273,Created,Confirmed,2025-10-02T07:44:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000578,BKG000273,Confirmed,Rescheduled,2025-10-04T02:44:00,agent,CUSTOMER_REQUEST,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000579,BKG000274,,Created,2026-02-12T08:35:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000580,BKG000274,Created,Confirmed,2026-02-13T02:35:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000581,BKG000275,,Created,2025-04-23T12:05:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000582,BKG000275,Created,Confirmed,2025-04-24T04:05:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000583,BKG000276,,Created,2025-04-04T10:18:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000584,BKG000276,Created,Confirmed,2025-04-04T11:18:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000585,BKG000277,,Created,2025-03-19T08:34:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000586,BKG000277,Created,Confirmed,2025-03-19T12:34:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000587,BKG000278,,Created,2025-02-16T10:00:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000588,BKG000278,Created,Confirmed,2025-02-17T08:00:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000589,BKG000279,,Created,2025-02-11T20:09:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000590,BKG000279,Created,Confirmed,2025-02-12T11:09:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000591,BKG000280,,Created,2026-02-23T14:53:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000592,BKG000280,Created,Confirmed,2026-02-24T13:53:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000593,BKG000281,,Created,2026-01-12T20:06:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000594,BKG000281,Created,Confirmed,2026-01-13T19:06:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000595,BKG000282,,Created,2026-01-17T16:33:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000596,BKG000282,Created,Confirmed,2026-01-18T15:33:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000597,BKG000283,,Created,2025-11-21T14:20:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000598,BKG000283,Created,Confirmed,2025-11-22T10:20:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000599,BKG000284,,Created,2025-12-19T17:09:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000600,BKG000284,Created,Confirmed,2025-12-20T00:09:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000601,BKG000285,,Created,2025-07-02T18:09:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000602,BKG000285,Created,Confirmed,2025-07-03T01:09:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000603,BKG000286,,Created,2025-01-11T19:24:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000604,BKG000286,Created,Confirmed,2025-01-11T20:24:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000605,BKG000287,,Created,2025-04-08T17:11:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000606,BKG000287,Created,Confirmed,2025-04-09T15:11:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000607,BKG000288,,Created,2025-08-19T12:52:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000608,BKG000288,Created,Confirmed,2025-08-20T10:52:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000609,BKG000289,,Created,2026-02-02T17:15:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000610,BKG000289,Created,Confirmed,2026-02-03T07:15:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000611,BKG000290,,Created,2025-06-15T14:41:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000612,BKG000290,Created,Confirmed,2025-06-16T08:41:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000613,BKG000291,,Created,2025-02-24T15:12:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000614,BKG000292,,Created,2025-11-07T19:04:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000615,BKG000292,Created,Confirmed,2025-11-07T23:04:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000616,BKG000292,Confirmed,Rescheduled,2025-11-09T23:04:00,customer,NO_SLOT_AVAILABLE,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000617,BKG000293,,Created,2026-02-25T13:50:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000618,BKG000293,Created,Confirmed,2026-02-26T02:50:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000619,BKG000293,Confirmed,Cancelled,2026-02-26T15:50:00,agent,NO_SLOT_AVAILABLE,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000620,BKG000294,,Created,2026-05-07T16:06:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000621,BKG000294,Created,Confirmed,2026-05-08T14:06:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000622,BKG000295,,Created,2025-10-13T19:35:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000623,BKG000295,Created,Confirmed,2025-10-13T22:35:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000624,BKG000296,,Created,2025-10-09T14:32:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000625,BKG000296,Created,Confirmed,2025-10-10T10:32:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000626,BKG000297,,Created,2026-01-27T18:27:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000627,BKG000297,Created,Confirmed,2026-01-28T03:27:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000628,BKG000298,,Created,2025-08-18T14:00:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000629,BKG000298,Created,Confirmed,2025-08-19T12:00:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000630,BKG000298,Confirmed,Rescheduled,2025-08-21T09:00:00,customer,CUSTOMER_REQUEST,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000631,BKG000299,,Created,2025-04-24T11:54:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000632,BKG000300,,Created,2025-07-02T10:08:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000633,BKG000300,Created,Confirmed,2025-07-03T06:08:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000634,BKG000301,,Created,2025-10-19T11:46:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000635,BKG000301,Created,Confirmed,2025-10-20T04:46:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000636,BKG000302,,Created,2025-02-10T20:03:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000637,BKG000302,Created,Confirmed,2025-02-11T16:03:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000638,BKG000303,,Created,2025-06-06T16:02:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000639,BKG000303,Created,Confirmed,2025-06-07T16:02:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000640,BKG000304,,Created,2026-05-13T15:48:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000641,BKG000304,Created,Confirmed,2026-05-13T17:48:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000642,BKG000305,,Created,2025-09-01T17:47:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000643,BKG000305,Created,Confirmed,2025-09-02T03:47:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000644,BKG000306,,Created,2025-09-04T16:12:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000645,BKG000306,Created,Confirmed,2025-09-04T23:12:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000646,BKG000307,,Created,2026-02-02T14:20:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000647,BKG000307,Created,Confirmed,2026-02-03T14:20:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000648,BKG000308,,Created,2025-11-01T18:01:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000649,BKG000308,Created,Confirmed,2025-11-02T05:01:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000650,BKG000309,,Created,2025-04-13T18:23:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000651,BKG000309,Created,Confirmed,2025-04-13T19:23:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000652,BKG000310,,Created,2025-06-25T19:51:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000653,BKG000310,Created,Confirmed,2025-06-26T03:51:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000654,BKG000311,,Created,2025-10-08T15:39:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000655,BKG000311,Created,Confirmed,2025-10-09T13:39:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000656,BKG000312,,Created,2025-05-26T11:50:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000657,BKG000313,,Created,2025-05-30T18:24:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000658,BKG000313,Created,Confirmed,2025-05-31T09:24:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000659,BKG000313,Confirmed,Rescheduled,2025-06-01T03:24:00,agent,CUSTOMER_REQUEST,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000660,BKG000314,,Created,2025-09-14T15:35:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000661,BKG000315,,Created,2025-06-27T18:22:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000662,BKG000315,Created,Confirmed,2025-06-27T23:22:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000663,BKG000316,,Created,2026-04-29T16:17:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000664,BKG000316,Created,Confirmed,2026-04-30T00:17:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000665,BKG000317,,Created,2025-10-21T10:27:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000666,BKG000317,Created,Confirmed,2025-10-21T20:27:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000667,BKG000317,Confirmed,Cancelled,2025-10-23T12:27:00,customer,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000668,BKG000318,,Created,2026-03-18T10:19:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000669,BKG000318,Created,Confirmed,2026-03-18T20:19:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000670,BKG000318,Confirmed,Cancelled,2026-03-21T20:19:00,customer,CUSTOMER_REQUEST,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000671,BKG000319,,Created,2025-04-05T13:53:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000672,BKG000319,Created,Confirmed,2025-04-06T02:53:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000673,BKG000320,,Created,2026-02-03T11:06:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000674,BKG000320,Created,Confirmed,2026-02-04T02:06:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000675,BKG000321,,Created,2025-07-03T09:44:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000676,BKG000321,Created,Confirmed,2025-07-04T01:44:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000677,BKG000322,,Created,2025-03-12T10:12:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000678,BKG000323,,Created,2025-04-01T15:55:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000679,BKG000323,Created,Confirmed,2025-04-02T01:55:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000680,BKG000324,,Created,2026-01-04T13:25:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000681,BKG000324,Created,Confirmed,2026-01-05T02:25:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000682,BKG000325,,Created,2025-09-23T16:25:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000683,BKG000325,Created,Confirmed,2025-09-24T02:25:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000684,BKG000326,,Created,2026-02-01T12:29:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000685,BKG000326,Created,Confirmed,2026-02-01T23:29:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000686,BKG000327,,Created,2026-01-05T16:07:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000687,BKG000327,Created,Confirmed,2026-01-05T21:07:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000688,BKG000328,,Created,2025-04-02T15:37:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000689,BKG000328,Created,Confirmed,2025-04-03T08:37:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000690,BKG000328,Confirmed,Cancelled,2025-04-06T06:37:00,agent,PAYMENT_PENDING,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000691,BKG000329,,Created,2025-12-28T15:40:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000692,BKG000329,Created,Confirmed,2025-12-29T07:40:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000693,BKG000330,,Created,2025-01-23T20:10:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000694,BKG000330,Created,Confirmed,2025-01-23T22:10:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000695,BKG000331,,Created,2025-06-08T19:49:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000696,BKG000331,Created,Confirmed,2025-06-09T02:49:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000697,BKG000332,,Created,2025-01-07T15:31:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000698,BKG000332,Created,Confirmed,2025-01-08T08:31:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000699,BKG000333,,Created,2025-08-15T09:38:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000700,BKG000333,Created,Confirmed,2025-08-16T06:38:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000701,BKG000334,,Created,2025-01-29T18:22:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000702,BKG000334,Created,Confirmed,2025-01-30T02:22:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000703,BKG000335,,Created,2025-04-02T10:43:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000704,BKG000335,Created,Confirmed,2025-04-03T07:43:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000705,BKG000336,,Created,2026-01-29T12:20:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000706,BKG000336,Created,Confirmed,2026-01-30T08:20:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000707,BKG000336,Confirmed,Cancelled,2026-01-31T07:20:00,agent,CUSTOMER_REQUEST,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000708,BKG000337,,Created,2025-03-04T19:55:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000709,BKG000337,Created,Confirmed,2025-03-04T22:55:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000710,BKG000338,,Created,2025-09-05T19:44:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000711,BKG000338,Created,Confirmed,2025-09-06T12:44:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000712,BKG000339,,Created,2025-09-24T19:40:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000713,BKG000339,Created,Confirmed,2025-09-25T09:40:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000714,BKG000340,,Created,2025-08-27T18:50:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000715,BKG000340,Created,Confirmed,2025-08-28T13:50:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000716,BKG000341,,Created,2025-01-06T18:12:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000717,BKG000341,Created,Confirmed,2025-01-06T22:12:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000718,BKG000342,,Created,2025-12-18T13:21:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000719,BKG000342,Created,Confirmed,2025-12-19T13:21:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000720,BKG000343,,Created,2026-04-15T15:51:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000721,BKG000343,Created,Confirmed,2026-04-15T16:51:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000722,BKG000344,,Created,2026-03-04T16:19:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000723,BKG000344,Created,Confirmed,2026-03-04T20:19:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000724,BKG000345,,Created,2025-05-24T08:21:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000725,BKG000345,Created,Confirmed,2025-05-25T05:21:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000726,BKG000346,,Created,2025-05-20T14:05:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000727,BKG000346,Created,Confirmed,2025-05-20T20:05:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000728,BKG000346,Confirmed,Cancelled,2025-05-22T14:05:00,customer,NO_SLOT_AVAILABLE,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000729,BKG000347,,Created,2025-07-11T20:02:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000730,BKG000347,Created,Confirmed,2025-07-12T11:02:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000731,BKG000347,Confirmed,Cancelled,2025-07-13T20:02:00,customer,NO_SLOT_AVAILABLE,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000732,BKG000348,,Created,2026-04-18T15:46:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000733,BKG000348,Created,Confirmed,2026-04-19T05:46:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000734,BKG000349,,Created,2025-07-18T19:55:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000735,BKG000349,Created,Confirmed,2025-07-18T22:55:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000736,BKG000350,,Created,2025-02-22T16:49:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000737,BKG000351,,Created,2025-09-30T13:49:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000738,BKG000351,Created,Confirmed,2025-09-30T22:49:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000739,BKG000352,,Created,2025-04-16T16:22:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000740,BKG000352,Created,Confirmed,2025-04-17T11:22:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000741,BKG000353,,Created,2025-10-04T15:03:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000742,BKG000354,,Created,2025-04-02T19:38:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000743,BKG000354,Created,Confirmed,2025-04-02T20:38:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000744,BKG000355,,Created,2025-02-17T20:58:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000745,BKG000355,Created,Confirmed,2025-02-18T18:58:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000746,BKG000356,,Created,2026-04-13T13:25:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000747,BKG000356,Created,Confirmed,2026-04-14T06:25:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000748,BKG000357,,Created,2025-02-27T13:30:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000749,BKG000357,Created,Confirmed,2025-02-28T05:30:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000750,BKG000357,Confirmed,Cancelled,2025-03-02T09:30:00,agent,PAYMENT_PENDING,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000751,BKG000358,,Created,2025-06-16T16:41:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000752,BKG000358,Created,Confirmed,2025-06-17T00:41:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000753,BKG000359,,Created,2025-10-08T10:30:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000754,BKG000360,,Created,2026-01-14T19:36:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000755,BKG000360,Created,Confirmed,2026-01-15T07:36:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000756,BKG000361,,Created,2026-05-05T14:04:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000757,BKG000361,Created,Confirmed,2026-05-06T05:04:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000758,BKG000362,,Created,2026-02-23T10:56:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000759,BKG000362,Created,Confirmed,2026-02-24T06:56:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000760,BKG000363,,Created,2025-04-11T11:43:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000761,BKG000363,Created,Confirmed,2025-04-11T23:43:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000762,BKG000364,,Created,2026-03-10T10:54:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000763,BKG000365,,Created,2025-05-01T14:44:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000764,BKG000365,Created,Confirmed,2025-05-01T15:44:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000765,BKG000366,,Created,2025-03-13T11:35:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000766,BKG000366,Created,Confirmed,2025-03-13T13:35:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000767,BKG000366,Confirmed,Cancelled,2025-03-16T20:35:00,customer,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000768,BKG000367,,Created,2025-02-06T18:01:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000769,BKG000367,Created,Confirmed,2025-02-07T06:01:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000770,BKG000368,,Created,2026-04-03T20:44:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000771,BKG000368,Created,Confirmed,2026-04-04T20:44:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000772,BKG000369,,Created,2025-04-06T14:38:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000773,BKG000369,Created,Confirmed,2025-04-07T13:38:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000774,BKG000370,,Created,2025-10-18T15:45:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000775,BKG000370,Created,Confirmed,2025-10-19T07:45:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000776,BKG000371,,Created,2025-09-25T17:05:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000777,BKG000371,Created,Confirmed,2025-09-25T23:05:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000778,BKG000372,,Created,2025-08-29T15:32:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000779,BKG000372,Created,Confirmed,2025-08-30T13:32:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000780,BKG000373,,Created,2025-12-22T17:47:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000781,BKG000373,Created,Confirmed,2025-12-22T23:47:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000782,BKG000374,,Created,2025-12-03T12:51:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000783,BKG000374,Created,Confirmed,2025-12-04T11:51:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000784,BKG000375,,Created,2025-11-12T12:17:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000785,BKG000376,,Created,2025-05-14T20:44:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000786,BKG000376,Created,Confirmed,2025-05-15T05:44:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000787,BKG000377,,Created,2026-03-05T15:48:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000788,BKG000377,Created,Confirmed,2026-03-06T13:48:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000789,BKG000378,,Created,2026-01-22T09:03:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000790,BKG000378,Created,Confirmed,2026-01-22T12:03:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000791,BKG000379,,Created,2025-05-15T10:33:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000792,BKG000380,,Created,2026-05-05T14:39:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000793,BKG000380,Created,Confirmed,2026-05-06T03:39:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000794,BKG000381,,Created,2025-09-24T13:43:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000795,BKG000381,Created,Confirmed,2025-09-24T21:43:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000796,BKG000382,,Created,2025-12-17T15:22:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000797,BKG000382,Created,Confirmed,2025-12-17T18:22:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000798,BKG000383,,Created,2026-05-02T17:40:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000799,BKG000383,Created,Confirmed,2026-05-03T17:40:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000800,BKG000384,,Created,2026-04-04T09:44:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000801,BKG000384,Created,Confirmed,2026-04-04T14:44:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000802,BKG000385,,Created,2025-03-24T20:04:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000803,BKG000385,Created,Confirmed,2025-03-25T06:04:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000804,BKG000386,,Created,2025-08-14T09:31:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000805,BKG000386,Created,Confirmed,2025-08-14T23:31:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000806,BKG000387,,Created,2026-04-13T15:45:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000807,BKG000387,Created,Confirmed,2026-04-14T08:45:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000808,BKG000388,,Created,2025-03-18T18:40:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000809,BKG000388,Created,Confirmed,2025-03-18T19:40:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000810,BKG000388,Confirmed,Rescheduled,2025-03-21T11:40:00,customer,DUPLICATE_BOOKING,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000811,BKG000389,,Created,2025-09-21T19:49:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000812,BKG000389,Created,Confirmed,2025-09-22T00:49:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000813,BKG000390,,Created,2025-03-04T17:34:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000814,BKG000390,Created,Confirmed,2025-03-05T13:34:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000815,BKG000391,,Created,2025-02-11T15:48:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000816,BKG000391,Created,Confirmed,2025-02-12T00:48:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000817,BKG000392,,Created,2026-04-04T09:40:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000818,BKG000392,Created,Confirmed,2026-04-04T19:40:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000819,BKG000393,,Created,2025-09-08T14:04:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000820,BKG000393,Created,Confirmed,2025-09-08T19:04:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000821,BKG000394,,Created,2025-06-22T20:46:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000822,BKG000394,Created,Confirmed,2025-06-23T02:46:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000823,BKG000395,,Created,2026-01-12T10:31:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000824,BKG000395,Created,Confirmed,2026-01-13T08:31:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000825,BKG000396,,Created,2026-04-09T12:52:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000826,BKG000396,Created,Confirmed,2026-04-09T23:52:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000827,BKG000397,,Created,2025-02-02T20:12:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000828,BKG000397,Created,Confirmed,2025-02-03T09:12:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000829,BKG000398,,Created,2025-10-31T10:21:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000830,BKG000398,Created,Confirmed,2025-10-31T20:21:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000831,BKG000399,,Created,2026-04-19T17:02:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000832,BKG000399,Created,Confirmed,2026-04-19T22:02:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000833,BKG000400,,Created,2025-01-04T10:59:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000834,BKG000400,Created,Confirmed,2025-01-05T01:59:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000835,BKG000401,,Created,2025-11-24T12:33:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000836,BKG000401,Created,Confirmed,2025-11-25T11:33:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000837,BKG000402,,Created,2025-11-18T20:19:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000838,BKG000402,Created,Confirmed,2025-11-19T03:19:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000839,BKG000403,,Created,2026-03-18T20:34:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000840,BKG000403,Created,Confirmed,2026-03-19T08:34:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000841,BKG000404,,Created,2025-09-12T10:10:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000842,BKG000405,,Created,2025-01-23T09:47:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000843,BKG000405,Created,Confirmed,2025-01-24T07:47:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000844,BKG000405,Confirmed,Rescheduled,2025-01-24T17:47:00,customer,NO_SLOT_AVAILABLE,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000845,BKG000406,,Created,2026-01-05T15:37:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000846,BKG000406,Created,Confirmed,2026-01-05T19:37:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000847,BKG000407,,Created,2026-01-13T14:55:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000848,BKG000407,Created,Confirmed,2026-01-14T11:55:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000849,BKG000408,,Created,2025-04-21T17:29:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000850,BKG000408,Created,Confirmed,2025-04-21T21:29:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000851,BKG000409,,Created,2025-03-07T08:44:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000852,BKG000409,Created,Confirmed,2025-03-07T18:44:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000853,BKG000410,,Created,2026-03-30T12:38:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000854,BKG000410,Created,Confirmed,2026-03-31T03:38:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000855,BKG000411,,Created,2026-03-18T11:37:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000856,BKG000411,Created,Confirmed,2026-03-18T23:37:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000857,BKG000411,Confirmed,Cancelled,2026-03-20T03:37:00,customer,DUPLICATE_BOOKING,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000858,BKG000412,,Created,2025-10-24T11:57:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000859,BKG000412,Created,Confirmed,2025-10-24T12:57:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000860,BKG000412,Confirmed,Cancelled,2025-10-26T23:57:00,customer,DUPLICATE_BOOKING,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000861,BKG000413,,Created,2025-08-06T16:25:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000862,BKG000413,Created,Confirmed,2025-08-07T02:25:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000863,BKG000413,Confirmed,Cancelled,2025-08-08T05:25:00,agent,DUPLICATE_BOOKING,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000864,BKG000414,,Created,2025-12-21T19:26:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000865,BKG000414,Created,Confirmed,2025-12-22T08:26:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000866,BKG000415,,Created,2025-12-27T15:54:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000867,BKG000415,Created,Confirmed,2025-12-27T22:54:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000868,BKG000415,Confirmed,Rescheduled,2025-12-29T15:54:00,customer,PAYMENT_PENDING,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000869,BKG000416,,Created,2026-03-17T18:04:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000870,BKG000416,Created,Confirmed,2026-03-17T20:04:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000871,BKG000416,Confirmed,Cancelled,2026-03-19T21:04:00,customer,CUSTOMER_REQUEST,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000872,BKG000417,,Created,2026-02-08T18:05:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000873,BKG000417,Created,Confirmed,2026-02-08T22:05:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000874,BKG000418,,Created,2025-08-27T17:02:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000875,BKG000418,Created,Confirmed,2025-08-28T07:02:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000876,BKG000419,,Created,2025-10-04T09:41:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000877,BKG000419,Created,Confirmed,2025-10-04T11:41:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000878,BKG000420,,Created,2025-05-22T08:04:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000879,BKG000420,Created,Confirmed,2025-05-23T03:04:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000880,BKG000421,,Created,2025-08-20T17:23:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000881,BKG000421,Created,Confirmed,2025-08-21T13:23:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000882,BKG000422,,Created,2025-02-25T10:17:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000883,BKG000422,Created,Confirmed,2025-02-25T18:17:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000884,BKG000423,,Created,2025-08-31T13:26:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000885,BKG000423,Created,Confirmed,2025-08-31T23:26:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000886,BKG000424,,Created,2025-07-30T17:21:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000887,BKG000424,Created,Confirmed,2025-07-31T12:21:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000888,BKG000425,,Created,2026-04-05T20:19:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000889,BKG000425,Created,Confirmed,2026-04-06T20:19:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000890,BKG000426,,Created,2025-05-26T15:10:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000891,BKG000426,Created,Confirmed,2025-05-27T00:10:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000892,BKG000427,,Created,2025-01-22T13:36:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000893,BKG000427,Created,Confirmed,2025-01-23T04:36:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000894,BKG000428,,Created,2025-07-10T15:34:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000895,BKG000428,Created,Confirmed,2025-07-11T14:34:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000896,BKG000429,,Created,2025-03-21T08:47:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000897,BKG000429,Created,Confirmed,2025-03-22T05:47:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000898,BKG000429,Confirmed,Rescheduled,2025-03-23T09:47:00,agent,NO_SLOT_AVAILABLE,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000899,BKG000430,,Created,2025-06-23T19:07:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000900,BKG000430,Created,Confirmed,2025-06-24T09:07:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000901,BKG000430,Confirmed,Cancelled,2025-06-24T23:07:00,customer,CUSTOMER_REQUEST,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000902,BKG000431,,Created,2025-08-17T13:05:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000903,BKG000432,,Created,2025-10-03T15:43:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000904,BKG000432,Created,Confirmed,2025-10-03T18:43:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000905,BKG000432,Confirmed,Rescheduled,2025-10-05T03:43:00,agent,NO_SLOT_AVAILABLE,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000906,BKG000433,,Created,2025-03-17T19:54:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000907,BKG000433,Created,Confirmed,2025-03-18T04:54:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000908,BKG000434,,Created,2026-03-24T16:05:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000909,BKG000434,Created,Confirmed,2026-03-25T00:05:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000910,BKG000435,,Created,2025-03-13T17:38:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000911,BKG000435,Created,Confirmed,2025-03-13T23:38:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000912,BKG000436,,Created,2025-02-15T08:26:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000913,BKG000436,Created,Confirmed,2025-02-16T01:26:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000914,BKG000437,,Created,2025-05-29T16:31:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000915,BKG000437,Created,Confirmed,2025-05-30T12:31:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000916,BKG000437,Confirmed,Cancelled,2025-05-30T23:31:00,customer,NO_SLOT_AVAILABLE,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000917,BKG000438,,Created,2025-03-20T12:19:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000918,BKG000438,Created,Confirmed,2025-03-21T12:19:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000919,BKG000439,,Created,2026-01-27T12:31:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000920,BKG000439,Created,Confirmed,2026-01-27T21:31:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000921,BKG000440,,Created,2025-07-11T16:46:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000922,BKG000440,Created,Confirmed,2025-07-11T21:46:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000923,BKG000440,Confirmed,Cancelled,2025-07-14T03:46:00,customer,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000924,BKG000441,,Created,2025-03-25T08:17:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000925,BKG000441,Created,Confirmed,2025-03-26T07:17:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000926,BKG000442,,Created,2026-01-28T18:11:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000927,BKG000442,Created,Confirmed,2026-01-29T06:11:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000928,BKG000443,,Created,2025-02-19T16:37:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000929,BKG000443,Created,Confirmed,2025-02-20T06:37:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000930,BKG000443,Confirmed,Cancelled,2025-02-22T08:37:00,customer,PAYMENT_PENDING,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000931,BKG000444,,Created,2025-06-24T10:06:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000932,BKG000444,Created,Confirmed,2025-06-25T07:06:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000933,BKG000445,,Created,2025-03-01T10:59:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000934,BKG000445,Created,Confirmed,2025-03-01T13:59:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000935,BKG000446,,Created,2025-01-15T19:52:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000936,BKG000446,Created,Confirmed,2025-01-16T19:52:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000937,BKG000447,,Created,2025-08-06T19:48:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000938,BKG000448,,Created,2025-08-29T09:58:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000939,BKG000449,,Created,2025-04-05T18:22:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000940,BKG000449,Created,Confirmed,2025-04-06T10:22:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000941,BKG000450,,Created,2025-02-20T17:48:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000942,BKG000450,Created,Confirmed,2025-02-20T18:48:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000943,BKG000451,,Created,2025-07-07T19:37:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000944,BKG000451,Created,Confirmed,2025-07-08T18:37:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000945,BKG000452,,Created,2025-07-28T09:48:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000946,BKG000452,Created,Confirmed,2025-07-29T05:48:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000947,BKG000453,,Created,2025-02-12T13:31:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000948,BKG000453,Created,Confirmed,2025-02-12T19:31:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000949,BKG000454,,Created,2025-04-07T09:57:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000950,BKG000454,Created,Confirmed,2025-04-08T02:57:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000951,BKG000454,Confirmed,Rescheduled,2025-04-08T16:57:00,agent,NO_SLOT_AVAILABLE,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000952,BKG000455,,Created,2025-09-25T18:43:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000953,BKG000455,Created,Confirmed,2025-09-25T22:43:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000954,BKG000456,,Created,2026-05-15T11:21:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000955,BKG000456,Created,Confirmed,2026-05-15T21:21:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000956,BKG000457,,Created,2026-01-23T20:51:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000957,BKG000457,Created,Confirmed,2026-01-24T05:51:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000958,BKG000458,,Created,2025-02-25T09:16:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000959,BKG000458,Created,Confirmed,2025-02-25T16:16:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000960,BKG000459,,Created,2026-05-13T10:24:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000961,BKG000459,Created,Confirmed,2026-05-14T06:24:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000962,BKG000460,,Created,2025-12-05T15:31:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000963,BKG000460,Created,Confirmed,2025-12-05T16:31:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000964,BKG000461,,Created,2025-07-16T15:20:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000965,BKG000461,Created,Confirmed,2025-07-17T03:20:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000966,BKG000462,,Created,2025-03-10T12:45:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000967,BKG000462,Created,Confirmed,2025-03-11T12:45:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000968,BKG000463,,Created,2025-09-17T08:25:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000969,BKG000463,Created,Confirmed,2025-09-17T09:25:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000970,BKG000464,,Created,2025-03-07T13:22:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000971,BKG000464,Created,Confirmed,2025-03-07T20:22:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000972,BKG000465,,Created,2025-06-29T08:42:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000973,BKG000465,Created,Confirmed,2025-06-29T12:42:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000974,BKG000466,,Created,2025-01-11T16:20:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000975,BKG000466,Created,Confirmed,2025-01-12T14:20:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000976,BKG000467,,Created,2025-06-12T14:36:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000977,BKG000467,Created,Confirmed,2025-06-13T03:36:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000978,BKG000468,,Created,2025-03-27T17:19:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000979,BKG000468,Created,Confirmed,2025-03-28T07:19:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000980,BKG000468,Confirmed,Rescheduled,2025-03-31T14:19:00,agent,DUPLICATE_BOOKING,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000981,BKG000469,,Created,2025-06-02T17:25:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000982,BKG000469,Created,Confirmed,2025-06-02T22:25:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000983,BKG000470,,Created,2025-08-07T11:22:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000984,BKG000470,Created,Confirmed,2025-08-07T23:22:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000985,BKG000471,,Created,2025-07-25T12:39:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000986,BKG000471,Created,Confirmed,2025-07-25T22:39:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000987,BKG000472,,Created,2025-05-18T18:34:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000988,BKG000472,Created,Confirmed,2025-05-19T08:34:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000989,BKG000472,Confirmed,Rescheduled,2025-05-19T23:34:00,customer,PAYMENT_PENDING,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000990,BKG000473,,Created,2025-03-19T19:43:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000991,BKG000473,Created,Confirmed,2025-03-20T09:43:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000992,BKG000473,Confirmed,Cancelled,2025-03-23T18:43:00,agent,DUPLICATE_BOOKING,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000993,BKG000474,,Created,2025-11-27T10:16:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000994,BKG000474,Created,Confirmed,2025-11-27T15:16:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000995,BKG000475,,Created,2025-09-06T16:27:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000996,BKG000475,Created,Confirmed,2025-09-06T21:27:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000997,BKG000476,,Created,2026-02-09T20:17:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000998,BKG000476,Created,Confirmed,2026-02-10T18:17:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0000999,BKG000477,,Created,2026-03-20T09:57:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001000,BKG000477,Created,Confirmed,2026-03-20T23:57:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001001,BKG000477,Confirmed,Cancelled,2026-03-23T17:57:00,agent,DUPLICATE_BOOKING,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001002,BKG000478,,Created,2025-09-25T18:53:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001003,BKG000478,Created,Confirmed,2025-09-26T08:53:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001004,BKG000479,,Created,2026-02-17T19:47:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001005,BKG000479,Created,Confirmed,2026-02-18T03:47:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001006,BKG000479,Confirmed,Rescheduled,2026-02-19T10:47:00,agent,NO_SLOT_AVAILABLE,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001007,BKG000480,,Created,2025-07-29T12:55:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001008,BKG000480,Created,Confirmed,2025-07-30T11:55:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001009,BKG000481,,Created,2026-03-27T20:59:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001010,BKG000481,Created,Confirmed,2026-03-28T15:59:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001011,BKG000482,,Created,2025-10-10T14:19:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001012,BKG000482,Created,Confirmed,2025-10-10T19:19:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001013,BKG000482,Confirmed,Cancelled,2025-10-11T19:19:00,agent,DUPLICATE_BOOKING,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001014,BKG000483,,Created,2026-04-20T12:19:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001015,BKG000483,Created,Confirmed,2026-04-21T08:19:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001016,BKG000483,Confirmed,Rescheduled,2026-04-22T00:19:00,customer,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001017,BKG000484,,Created,2026-02-09T08:17:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001018,BKG000484,Created,Confirmed,2026-02-10T07:17:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001019,BKG000484,Confirmed,Cancelled,2026-02-11T13:17:00,agent,CUSTOMER_REQUEST,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001020,BKG000485,,Created,2025-12-24T12:32:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001021,BKG000485,Created,Confirmed,2025-12-25T09:32:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001022,BKG000486,,Created,2025-11-19T15:50:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001023,BKG000487,,Created,2025-09-22T19:49:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001024,BKG000487,Created,Confirmed,2025-09-23T07:49:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001025,BKG000487,Confirmed,Cancelled,2025-09-25T16:49:00,agent,CUSTOMER_REQUEST,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001026,BKG000488,,Created,2025-12-18T17:52:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001027,BKG000488,Created,Confirmed,2025-12-18T19:52:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001028,BKG000489,,Created,2026-04-29T17:14:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001029,BKG000489,Created,Confirmed,2026-04-30T00:14:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001030,BKG000489,Confirmed,Rescheduled,2026-05-03T06:14:00,agent,NO_SLOT_AVAILABLE,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001031,BKG000490,,Created,2025-01-26T14:39:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001032,BKG000490,Created,Confirmed,2025-01-27T06:39:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001033,BKG000491,,Created,2026-01-31T15:52:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001034,BKG000491,Created,Confirmed,2026-01-31T19:52:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001035,BKG000492,,Created,2025-08-09T11:38:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001036,BKG000492,Created,Confirmed,2025-08-09T22:38:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001037,BKG000492,Confirmed,Rescheduled,2025-08-12T10:38:00,agent,NO_SLOT_AVAILABLE,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001038,BKG000493,,Created,2025-05-29T12:15:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001039,BKG000493,Created,Confirmed,2025-05-29T15:15:00,agent,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001040,BKG000493,Confirmed,Cancelled,2025-05-31T05:15:00,customer,NO_SLOT_AVAILABLE,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001041,BKG000494,,Created,2026-05-14T19:25:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001042,BKG000494,Created,Confirmed,2026-05-14T23:25:00,agent,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001043,BKG000495,,Created,2026-04-22T11:30:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001044,BKG000495,Created,Confirmed,2026-04-23T11:30:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001045,BKG000495,Confirmed,Rescheduled,2026-04-24T13:30:00,customer,NO_SLOT_AVAILABLE,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001046,BKG000496,,Created,2025-12-10T13:08:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001047,BKG000496,Created,Confirmed,2025-12-11T07:08:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001048,BKG000497,,Created,2025-02-15T13:45:00,system,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001049,BKG000497,Created,Confirmed,2025-02-16T04:45:00,agent,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001050,BKG000498,,Created,2026-01-18T13:59:00,system,,,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001051,BKG000498,Created,Confirmed,2026-01-19T05:59:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001052,BKG000499,,Created,2026-01-13T15:48:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001053,BKG000499,Created,Confirmed,2026-01-14T11:48:00,system,,Updated by service advisor,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001054,BKG000500,,Created,2025-01-19T15:16:00,system,,Status updated automatically,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
+EVT0001055,BKG000500,Created,Confirmed,2025-01-19T17:16:00,agent,,Customer contacted successfully,json_event_source_team_a,booking_status_events,2026-05-23 13:21:50
